@@ -1,0 +1,11 @@
+{
+  "id": "atlas.selection",
+  "name": "Сведения о выделении",
+  "version": "0.1.0",
+  "api": 1,
+  "dataVersion": 1,
+  "permissions": ["selection.read"],
+  "dependencies": [],
+  "commands": [{"id":"atlas.selection.inspect","title":"Показать выделение"}],
+  "panel": "selection"
+}

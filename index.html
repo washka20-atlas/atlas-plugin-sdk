@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" href="data:,">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Атлас · Проверка плагина</title>
+  <style>
+    body { margin: 0; background: #f5f7fb; color: #17243a; font: 15px/1.5 system-ui }
+    main { max-width: 760px; margin: 7vh auto; padding: 20px }
+    h1 { margin: 0; font-size: 24px }
+    p { color: #526071 }
+    header, footer { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; justify-content: space-between }
+    button, select { font: inherit; max-width: 100%; padding: 7px 12px; border-radius: 8px; background: white; border: 1px solid #abb8ca }
+    button:enabled { color: white; background: #2456cd; cursor: pointer; border-color: #2456cd }
+    :focus-visible { outline: 3px solid #247aa3; outline-offset: 3px }
+    #panel { padding: 22px; background: white; margin: 20px 0; border: 1px solid #dce2ed; border-radius: 12px }
+    output { overflow-wrap: anywhere }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Проверка плагина</h1>
+      <label><input id="enabled" type="checkbox" checked> Плагин включён</label>
+    </header>
+    <p>Тестовая доска. Панели доступны только сведения о выделении.</p>
+    <label for="selection">Экран</label>
+    <select id="selection">
+      <option value="order">Оформление заказа</option>
+      <option value="delivery">Адрес доставки и время получения заказа в пункте выдачи</option>
+      <option value="">Снять выделение</option>
+    </select>
+    <div id="panel"></div>
+    <footer><button id="inspect" type="button" disabled>Показать выделение</button><output id="result"></output></footer>
+  </main>
+  <script type="module" src="/example/dev.ts"></script>
+</body>
+</html>
