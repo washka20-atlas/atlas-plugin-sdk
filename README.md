@@ -1,6 +1,6 @@
 # SDK плагинов Атласа
 
-[План по версиям](https://github.com/orgs/washka20-atlas/projects/1/views/1) · [Задачи по компонентам](https://github.com/orgs/washka20-atlas/projects/1/views/9) · [Каталог плагинов](https://github.com/orgs/washka20-atlas/projects/1/views/8)
+[План по версиям](https://github.com/orgs/washka20-atlas/projects/1/views/1) · [Задачи по компонентам](https://github.com/orgs/washka20-atlas/projects/1/views/9) · [Каталог плагинов](https://github.com/orgs/washka20-atlas/projects/1/views/8) · [Создать задачу](https://github.com/washka20-atlas/atlas/issues/new?title=%5BSDK%5D%20)
 
 Здесь находятся контракт сообщений, проверка зависимостей и пример панели «Сведения о выделении» (`atlas.selection`) для [Атласа](https://github.com/washka20-atlas/atlas). Команда «Показать выделение» возвращает текущий экран. Панель показывает название, идентификаторы документа и экрана, а также ревизию. Для этого достаточно права `selection.read`.
 

@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Создать задачу в Атласе
+    url: https://github.com/washka20-atlas/atlas/issues/new?title=%5BSDK%5D%20
+    about: Задачи для SDK попадут в общую очередь Атласа.
