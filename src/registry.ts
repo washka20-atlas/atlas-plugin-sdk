@@ -12,7 +12,7 @@ export function resolvePlugins(candidates: Candidate[], profile: 'sandbox' | 'pr
   const commands = new Set<string>()
   for (const candidate of candidates) {
     const plugin = manifest.parse(candidate.description)
-    if (profile !== 'sandbox' && candidate.verified !== true) throw Error('Пакет не проверен')
+    if ((profile !== 'sandbox' || plugin.panel === 'service') && candidate.verified !== true) throw Error('Пакет не проверен')
     if (plugins.has(plugin.id)) throw Error('Повтор ID плагина ' + plugin.id)
     for (const grant of plugin.permissions) {
       if (!candidate.grants.has(grant)) throw Error('Не выдано право ' + grant)

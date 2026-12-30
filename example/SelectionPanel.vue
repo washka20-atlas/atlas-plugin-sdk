@@ -1,10 +1,11 @@
 <script setup lang="ts">
 import type { Selection } from '../src/contract.ts'
+import description from './manifest.json'
 defineProps<{ selection: Selection }>()
 </script>
 
 <template>
-  <section aria-label="Сведения о выделении" aria-live="polite">
+  <section :aria-label="description.name" aria-live="polite">
     <h2>{{ selection?.title || 'Нет выделения' }}</h2>
     <p v-if="!selection">Выберите экран на холсте.</p>
     <dl v-else>

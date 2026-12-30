@@ -1,9 +1,8 @@
 import { readFileSync, writeFileSync } from 'node:fs'
 import { z } from 'zod'
-import { manifest, message } from './src/contract.ts'
-import example from './example/manifest.json' with { type: 'json' }
+import { manifest, message, parsePackage } from './src/contract.ts'
 
-const description = manifest.parse(example)
+const description = manifest.parse(JSON.parse(readFileSync('example/manifest.json', 'utf8')))
 for (const [file, value] of Object.entries({
   'manifest.json': description,
   'manifest.schema.json': z.toJSONSchema(manifest),
@@ -13,4 +12,8 @@ for (const [file, value] of Object.entries({
     js: readFileSync('dist/panel.js', 'utf8'),
     css: readFileSync('dist/plugin.css', 'utf8'),
   },
-})) writeFileSync('dist/' + file, JSON.stringify(value, null, 2) + '\n')
+})) {
+  const json = JSON.stringify(value, null, 2) + '\n'
+  if (file.endsWith('.atlasplugin')) parsePackage(json)
+  writeFileSync('dist/' + file, json)
+}

@@ -1,13 +1,22 @@
 {
   "name": "@washka20-atlas/atlas-plugin-sdk",
-  "version": "0.5.0",
+  "version": "0.5.3",
   "private": true,
   "type": "module",
+  "exports": {
+    "./panel": "./src/panel.ts",
+    "./contract": "./src/contract.ts",
+    "./registry": "./src/registry.ts"
+  },
+  "bin": {
+    "atlas": "./bin/atlas.mjs"
+  },
   "scripts": {
     "dev": "vite --host 127.0.0.1",
     "build": "vue-tsc --noEmit && vite build && vite build --mode panel && node schema.ts",
     "test": "node --test tests/*.test.ts",
-    "test:panel": "node --test tests/panel.browser.ts"
+    "test:panel": "node --test tests/panel.browser.ts",
+    "test:cli": "node --test tests/cli.browser.ts"
   },
   "dependencies": {
     "vue": "3.5.48",

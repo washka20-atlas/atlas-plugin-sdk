@@ -1,7 +1,7 @@
 {
   "id": "atlas.selection",
   "name": "Сведения о выделении",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "api": 1,
   "dataVersion": 1,
   "permissions": ["selection.read"],
